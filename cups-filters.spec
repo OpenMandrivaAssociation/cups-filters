@@ -6,7 +6,7 @@ Name:		cups-filters
 Version:	2.0.1
 %if "%{beta}" == ""
 %if "%{scmrev}" == ""
-Release:	2
+Release:	3
 Source0:	https://github.com/OpenPrinting/cups-filters/releases/download/%{version}/cups-filters-%{version}.tar.xz
 %else
 Release:	0.%{scmrev}1
@@ -23,7 +23,7 @@ Source0:	%{name}-%{scmrev}.tar.xz
 %endif
 Source100:	%{name}.rpmlintrc
 Summary:	Print filters for use with CUPS
-URL:		https://www.linuxfoundation.org/collaborate/workgroups/openprinting/cups-filters
+URL:		https://github.com/OpenPrinting/cups-filters
 Group:		System/Printing
 BuildRequires:	autoconf
 BuildRequires:	automake
